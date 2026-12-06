@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-mcp-pinned-version",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node scripts/ask-mcp.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "shadcn": "4.24.1"
+  }
+}
